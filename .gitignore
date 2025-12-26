@@ -1,0 +1,4 @@
+#Ignore the .env file and modules folder
+.env
+.env.local
+node_modules
